@@ -1,0 +1,9 @@
+{
+  "name": "cc-autoresearch",
+  "version": "0.1.0",
+  "description": "Autonomous experiment loop for Claude Code",
+  "author": {
+    "name": "carraesmb"
+  },
+  "license": "MIT"
+}

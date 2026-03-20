@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "autoresearch": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/scripts/autoresearch-mcp.mjs"
+      ]
+    }
+  }
+}
